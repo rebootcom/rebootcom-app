@@ -58,7 +58,7 @@ UPDATE_CONFIG = {
     # ── Nama file installer / zip yang akan didownload ────────────────────────
     # Untuk GitHub: nama asset di release (cth: "rebootcom-win.zip")
     # Untuk mode url: nama file di download_url
-    "asset_name": "rebootcom-win.zip",
+    "asset_name": "RebootCom_v1.0_Setup.zip",
 
     # ── Update iklan (konten iklan bisa diperbarui tanpa update app) ──────────
     "ad_manifest_url": "https://rebootcom.id/ads/manifest.json",
